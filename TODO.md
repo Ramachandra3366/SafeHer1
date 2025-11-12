@@ -1,0 +1,4 @@
+- [ ] Update login_page.dart with full LoginPage code including controllers and _login logic, fix asset path to 'assets/safeher_background.jpg'
+- [ ] Update home_page.dart to define HomePage class, remove LoginPage code and self-import
+- [ ] Test the app for errors
+- [ ] Update map_page.dart to add a new feature for displaying the estimated time of arrival (ETA) for the route.
